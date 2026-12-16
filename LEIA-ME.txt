@@ -1,0 +1,15 @@
+Duck Life 4 - Tradução PT-BR
+============================
+
+1. Feche o jogo.
+2. Execute Instalar-DuckLife4-PTBR.exe e escolha 1 (Instalar). Leva alguns minutos.
+3. Abra o jogo pela Steam.
+
+Para desfazer: rode de novo e escolha 2 (Restaurar).
+O instalador guarda os originais (cerca de 20 MB) na pasta do jogo.
+
+O .exe não é assinado; se o Windows avisar, clique em "Mais informações" >
+"Executar assim mesmo".
+
+Tradução de fãs, sem fins lucrativos e sem vínculo com a MoFunZone.
+Feita por IA (Claude Code) com revisão de kaua0f0m.

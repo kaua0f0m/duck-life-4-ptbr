@@ -1,0 +1,8 @@
+Textos traduzidos (pasta dados/) - Duck Life 4 PT-BR
+
+Tradução de fãs, sem fins lucrativos, feita por IA (Claude Code, da Anthropic) com
+revisão do criador (kaua0f0m). Os textos originais pertencem à MoFunZone; esta
+tradução não tem vínculo com a empresa e não distribui arquivos do jogo.
+
+Os textos traduzidos estão sob a licença Creative Commons Atribuição-NãoComercial 4.0
+Internacional (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/deed.pt_BR
